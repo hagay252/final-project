@@ -1,0 +1,10 @@
+# סודות ומפתחות גישה
+.env
+.mcp.json
+.claude/settings.local.json
+.streamlit/secrets.toml
+
+# קבצים זמניים של Python ומערכת
+__pycache__/
+.venv/
+Thumbs.db
