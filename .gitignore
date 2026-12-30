@@ -3,6 +3,7 @@
 .mcp.json
 .claude/settings.local.json
 .streamlit/secrets.toml
+*.sec
 
 # קבצים זמניים של Python ומערכת
 __pycache__/

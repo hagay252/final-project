@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__supabase__list_tables",
+      "mcp__supabase__list_extensions",
+      "mcp__supabase__list_migrations",
+      "mcp__supabase__get_project",
+      "mcp__supabase__get_advisors",
+      "mcp__supabase__get_logs"
+    ],
+    "ask": [
+      "mcp__supabase__execute_sql"
+    ],
+    "deny": [
+      "mcp__supabase__apply_migration",
+      "mcp__supabase__create_project",
+      "mcp__supabase__pause_project",
+      "mcp__supabase__restore_project",
+      "Read(eval/golden.yaml)"
+    ]
+  }
+}
