@@ -18,5 +18,19 @@
       "mcp__supabase__restore_project",
       "Read(eval/golden.yaml)"
     ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__supabase__execute_sql",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/block_destructive_sql.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
   }
 }
